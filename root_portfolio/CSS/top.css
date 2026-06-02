@@ -1,0 +1,498 @@
+@charset "utf-8";
+
+*,
+*::before,
+*::after {
+    box-sizing: inherit;
+}
+
+html {
+    box-sizing: border-box;
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+    color: #442E0F;
+}
+
+/* ドット柄の背景 */
+.bg_pattern {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: #ffff;
+    opacity: 0.4;
+    z-index: -1;
+}
+
+/* ---ドットが規則的に並ぶ背景を作る--- */
+.Polka_v2 {
+    background-image: radial-gradient(#fac562ea 2px, transparent 2px), radial-gradient(#fac562ea 2px, #ffffff 2px);
+    background-size: 40px 40px;
+    background-position: 0 0, 20px 20px;
+}
+
+.wrapper {
+    padding-left: 4%;
+    padding-right: 4%;
+}
+
+@media (min-width: 768px)and(max-width:1023) {
+    .wrapper {
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+}
+
+@media (min-width: 1024px) {
+    .wrapper {
+        padding-left: 8%;
+        padding-right: 8%;
+    }
+}
+
+.kv {
+    padding-top: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+}
+
+@media (min-width: 1024px) {
+    .kv {
+        padding-top: 80px;
+        gap: 30px;
+        flex-direction: row;
+        justify-content: flex-start;
+        align-items: flex-start;
+    }
+}
+
+@media (min-width: 1024px) {
+    .kv_right {
+        align-items: flex-end;
+        padding-right: 4%;
+    }
+}
+
+.kv_box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 20px;
+}
+
+@media (min-width: 1024px) {
+    .kv_box {
+        flex-direction: row;
+        margin-left: 50px;
+    }
+}
+
+.my_logo {
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+    padding-top: 20px;
+    text-align: center;
+}
+
+@media (min-width: 1024px) {
+    .my_logo {
+        margin: 0;
+        padding-top: 0;
+        text-align: left;
+        max-width: 120px;
+    }
+}
+
+.my_logo img {
+    max-width: 80px;
+    height: auto;
+}
+
+@media (min-width: 1024px) {
+    .my_logo img {
+        max-width: 120px;
+    }
+}
+
+.kv_text {
+    max-width: 300px;
+    margin: 0 auto;
+    text-align: left;
+    font-size: 1.2rem;
+    line-height: 2;
+    padding-top: 20px;
+
+}
+
+@media (min-width: 1024px) {
+    .kv_text {
+        font-size: 1.45rem;
+        font-weight: 350;
+        margin: 20px;
+        padding-top: 0;
+    }
+}
+
+.nav_icon {
+    width: 100%;
+    order: -1;
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    padding-left: 0;
+    justify-content: center;
+    justify-items: center;
+    margin: 0 auto;
+    row-gap: 20px;
+    column-gap: 25px;
+    padding-top: 30px;
+}
+
+@media (min-width: 1024px) {
+    .nav_icon {
+        width: 100%;
+        margin-top: 10px;
+        justify-content: flex-start;
+    }
+}
+
+.nav_icon img {
+    width: 120px;
+    height: auto;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+@media (min-width: 1024px) {
+    .nav_icon img {
+        width: 100%;
+        max-width: 220px;
+    }
+}
+
+.nav_icon img:hover {
+    transform: scale(1.1);
+    opacity: 0.8;
+}
+
+.main_visu {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+@media (min-width: 1024px) {
+    .main_visu {
+        width: 50%;
+    }
+}
+
+.main_visu img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    border-radius: 130px;
+
+}
+
+@media (min-width: 1024px) {
+    .main_visu img {
+        width: 100%;
+        max-width: 435px;
+    }
+}
+
+.about {
+    background-color: #FFF8ED;
+    padding-left: 4%;
+    padding-right: 4%;
+    margin-top: 60px;
+    padding-bottom: 60px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+
+@media (min-width: 1024px) {
+    .about {
+        margin-top: 80px;
+        padding-bottom: 90px;
+    }
+}
+
+.about h2 {
+    font-size: 3rem;
+    font-weight: 300;
+    padding-top: 60px;
+}
+
+@media (min-width: 1024px) {
+    .about h2 {
+        font-size: 4.5rem;
+        font-weight: 300;
+        text-align: center;
+        padding-top: 100px;
+    }
+}
+
+.about_box .name {
+    font-size: 1rem;
+    padding-top: 30px;
+}
+
+@media (min-width: 1024px) {
+    .about_box .name {
+        font-size: 2rem;
+        font-weight: 360rem;
+        text-align: center;
+        padding-top: 60px;
+    }
+}
+
+.about_profile {
+    display: flex;
+    flex-direction: column;
+    margin-top: 30px;
+    gap: 30px;
+}
+
+@media (min-width: 1024px) {
+    .about_profile {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        gap: 40px;
+        margin-top: 40px;
+        overflow: hidden;
+    }
+}
+
+.about_profile img {
+    width: 80%;
+    max-width: 160px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 90px;
+    animation-name: poyopoyo;
+}
+
+@media (min-width: 1024px) {
+    .about_profile img {
+        max-width: 190px;
+        margin: 0;
+        height: auto;
+    }
+}
+
+.animation {
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-duration: 1.5s;
+    width: 160px;
+}
+
+@keyframes poyopoyo {
+
+    0%,
+    40%,
+    60%,
+    80% {
+        transform: scale(1.0);
+    }
+
+    50%,
+    70% {
+        transform: scale(0.95);
+    }
+}
+
+.about_profile .myself {
+    font-size: 1rem;
+    line-height: 1.8;
+    max-width: 250px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+@media (min-width: 1024px) {
+    .about_profile .myself {
+        font-size: 1.45rem;
+        margin: 0;
+        line-height: 1.5;
+        max-width: 400px;
+    }
+}
+
+.skills_box {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+}
+
+.skills_box h3 {
+    font-size: 2.2rem;
+    padding-top: 45px;
+    font-weight: 300;
+}
+
+@media (min-width: 1024px) {
+    .skills_box h3 {
+        font-size: 4rem;
+        font-weight: 300;
+        text-align: center;
+        padding-top: 70px;
+    }
+}
+
+.skills_box .training {
+    font-size: 0.9rem;
+    padding-top: 15px;
+}
+
+@media (min-width: 1024px) {
+    .skills_box .training {
+        font-size: 1.5rem;
+        text-align: center;
+        padding-top: 30px;
+    }
+}
+
+.skills_flexbox {
+    display: flex;
+    flex-direction: column;
+    row-gap: 30px;
+    column-gap: 17px;
+    padding-top: 20px;
+}
+
+@media (min-width: 1024px) {
+    .skills_flexbox {
+        padding-top: 40px;
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+        justify-content: center;
+        align-items: center;
+    }
+}
+
+.skills_itembox {
+    display: flex;
+    align-items: center;
+    margin: 0 auto;
+}
+
+.skills_item {
+    font-size: 1.2rem;
+    line-height: 2.2;
+}
+
+@media (min-width: 1024px) {
+    .skills_item {
+        font-size: 1.45rem;
+        line-height: 2.8;
+    }
+}
+
+.icon_item img {
+    width: 100%;
+    max-width: 150px;
+    height: 26.4px;
+}
+
+@media (min-width: 1024px) {
+    .icon_item img {
+        width: 100%;
+        max-width: 170px;
+        height: 40px;
+    }
+}
+
+.skills_text {
+    font-size: 1rem;
+    line-height: 1.2;
+    text-align: left;
+    align-items: center;
+    margin: 0 auto;
+    max-width: 200px;
+}
+
+@media (min-width: 1024px) {
+    .skills_text {
+        font-size: 1.5rem;
+        line-height: 1.33;
+        max-width: 435px;
+    }
+}
+
+.footer {
+    padding: 40px 0;
+    text-align: center;
+}
+
+@media (min-width: 1024px) {
+    .footer {
+        padding-top: 50px;
+        padding-bottom: 80px;
+    }
+}
+
+.up_btn img {
+    max-width: 75px;
+}
+
+@media (min-width: 1024px) {
+    .up_btn img {
+        width: 100%;
+        max-width: 100px;
+        margin-left: auto;
+        margin-right: auto;
+        display: block;
+        transition: transform 0.3s ease;
+    }
+}
+
+.up_btn img:hover {
+    transform: scale(1.1);
+}
+
+.instagram img {
+    max-width: 75px;
+    padding-top: 25px;
+}
+
+
+@media (min-width: 1024px) {
+    .instagram img {
+        width: 100%;
+        max-width: 85px;
+        margin-left: auto;
+        margin-right: auto;
+        display: block;
+        padding-top: 40px;
+    }
+}
+
+.copylight {
+    font-size: 0.9rem;
+    padding-top: 25px;
+}
+
+@media (min-width: 1024px) {
+    .copylight {
+        font-size: 1.3rem;
+        font-weight: 300;
+        text-align: center;
+        padding-top: 40px;
+    }
+}

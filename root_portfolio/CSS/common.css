@@ -1,0 +1,95 @@
+@charset "utf-8";
+
+
+html {
+    font-size: 62.5%;
+    color: #442E0F;
+    font-family: "Noto Sans JP", sans-serif;
+    scroll-behavior: smooth;
+}
+
+.h2,
+h3 {
+    font-family: 'Palette Mosaic', serif;
+    color: #845f3e;
+}
+
+.nav_icon img {
+    transition: transform 0.3s ease;
+}
+
+.nav_icon img:hover {
+    transform: scale(1.1);
+    opacity: 0.8;
+}
+
+/* ホバー時 */
+@media(min-width: 768px) and (max-width: 1023px) {
+    .nav_icon img {
+        width: 100%;
+        max-width: 220px;
+        display: block;
+    }
+}
+
+.footer {
+    padding: 40px 0;
+    text-align: center;
+}
+
+@media (min-width: 1024px) {
+    .footer {
+        padding-top: 50px;
+        padding-bottom: 80px;
+    }
+}
+
+.up_btn img {
+    max-width: 75px;
+}
+
+@media (min-width: 1024px) {
+    .up_btn img {
+        width: 100%;
+        max-width: 100px;
+        margin-left: auto;
+        margin-right: auto;
+        display: block;
+        transition: transform 0.3s ease;
+    }
+}
+
+.up_btn img:hover {
+    transform: scale(1.1);
+}
+
+.instagram img {
+    max-width: 75px;
+    padding-top: 25px;
+}
+
+
+@media (min-width: 1024px) {
+    .instagram img {
+        width: 100%;
+        max-width: 85px;
+        margin-left: auto;
+        margin-right: auto;
+        display: block;
+        padding-top: 40px;
+    }
+}
+
+.copylight {
+    font-size: 0.9rem;
+    padding-top: 25px;
+}
+
+@media (min-width: 1024px) {
+    .copylight {
+        font-size: 1.3rem;
+        font-weight: 300;
+        text-align: center;
+        padding-top: 40px;
+    }
+}
